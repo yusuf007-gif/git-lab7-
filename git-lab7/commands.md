@@ -5,3 +5,5 @@
 4. git commit - save staged achanges permanently
 4. git status - show what's changed
 5. git log - view commit history
+6. git branch - list, create, or delete branches
+7. git merge - combine changes from another branch
